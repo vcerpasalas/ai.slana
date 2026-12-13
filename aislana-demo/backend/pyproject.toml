@@ -1,0 +1,8 @@
+[project]
+name = "aislana-api"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+# Tells Vercel where the FastAPI app lives
+[tool.vercel]
+entrypoint = "app.main:app"
